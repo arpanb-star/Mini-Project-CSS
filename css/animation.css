@@ -1,0 +1,28 @@
+.box{
+    height: 100px;
+    width: 300px;
+    background-color: pink;
+    /* animation-name: widthAnimate;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-delay: 0.6ms;
+    animation-iteration-count: infinite;
+    animation-direction: alternate; */
+    color: white;;
+    animation: colorAnimate 10s ease-in 0.5ms infinite alternate;
+}
+@keyframes fontAnimation {
+    from{font-size:20px;}
+    to{font-size:40px;}
+}
+@keyframes colorAnimate {
+    0%{background-color: green;}
+    25%{background-color: blue;}
+    50%{background-color: red;}
+    75%{background-color: purple;}
+    100%{background-color: yellow;}
+}
+@keyframes widthAnimate {
+    from{width: 10px;}
+    to{width:400px;}
+}

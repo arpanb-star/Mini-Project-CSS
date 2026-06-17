@@ -1,0 +1,37 @@
+div{
+    height: 100px;
+    width: 300px;
+    /* border: 2px solid black; */
+    text-align: center;
+    margin: 20px auto;
+    padding: 0.33em;
+    box-shadow: 2px 2px 8px black;
+}
+/* div:nth-of-type(2n){
+background-color:green;
+}
+div:nth-of-type(2n-1){
+background-color:blue;
+} */
+/* #d{
+    transform: rotate(45deg);
+} */
+#e{
+    transform: scale(2,0.5);
+}
+#f{
+    transform: skew(60deg);
+}
+#g{
+    transform:translate(20px,30px);
+}
+#h{
+    transform: rotate(30deg) translate(50px,100px) skew(45deg);
+}
+section{
+    margin:200px;
+}
+#dd{
+    background-image: url("../html/hottest-babe.jpg");
+    background-size: cover;
+}
